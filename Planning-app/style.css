@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, sans-serif;
+}
+/* toutes les cellules */
+#planning th,
+#planning td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+/* en tête (jours) */
+#planning th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* première colonne (noms) */
+#planning td:first-child {
+  font-weight: bold;
+  text-align: left;
+}
+#planning td {
+  min-width: 40px;
+}
