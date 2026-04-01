@@ -2,10 +2,11 @@
 <html>
 <head>
      <meta charset="UTF-8">
+     <meta name ="viewport" content="width=device-width, initial-scale=1.0">
      <!-- Titre principal -->
      <title>Planning App</title>
 
-     <!-- CSS --> 
+     <!-- CSS -->
 
 <link rel="stylesheet" href="style.css">
 
@@ -16,21 +17,42 @@
 <body>
 
     <!-- Zone du planning -->
-     <h1 id="title">Planning</h1>
-     <div>
-        <button id="prev">⬅️</button>
-        <button id="next">➡️</button>
-     </div>
-
-    <table id="planning">
-        <thead></thead>
-        <tbody></tbody>
-    </table>
+     <main class="app-shell">
+        <section class="planner-card">
+           <div class="topbar">
+              <h1 id="title">Planning</h1>
+              <div class="month-nav">
+                 <button id="prev" aria-label="Mois precedent">Precedent</button>
+                 <button id="next" aria-label="Mois suivant">Suivant</button>
+              </div>
+           </div>
+           <div class="controls">
+              <select id="filter"></select>
+              <label class="toggle">
+                 <input type="checkbox" id="compact-view-toggle">
+                 Mode condense
+              </label>
+              <button type="button" id="coworkers-toggle">Voir les collegues</button>
+           </div>
+           <div class="table-wrap">
+              <table id="planning">
+                  <thead></thead>
+                  <tbody></tbody>
+              </table>
+           </div>
+        </section>
+     </main>
 
     <!-- JavaScipt -->
+
+
+<div id="menu" style="display:none; position:absolute; background:white; border:1px solid #ccc; padding:5px; z-index:1000;">
+  <div data-value="P">P</div>
+  <div data-value="OFF">OFF</div>
+  <div data-value="URG">URG</div>
+  <div data-value="DEM">DEM</div>
+</div>
  <script src="script.js"></script>
-
-
 </body>
 
 
